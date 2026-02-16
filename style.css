@@ -1,0 +1,101 @@
+/* la tipografia */
+html {
+  font-family: "Asimovian", sans-serif;
+  
+}
+
+body {
+    margin: 0;
+    background-color: #efefef;
+}
+/*Encabezado*/
+header {
+    background-color: black;
+    color: white;
+    padding: 1px;
+}
+header h1{
+    font-size: 4 rem;
+    text-align: center;
+}
+/* Menú de navegación */
+nav.menu {
+    background: #2f3542;
+    padding: 10px;
+    text-align: center;
+}
+nav.menu a {
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav.menu a:hover {
+    color:rgba(216, 57, 57, 0.767);
+}
+/* el contenido de las noticias */
+.container{
+    
+    width:400px;
+    margin: 0 auto;
+    
+    
+}
+section article{
+    transition: box-shadow 0.3s ease;
+    background-color: white;
+    background-position: center;
+    margin: 1rem 0;
+    border-radius: 2 px;
+    padding:  25px  0; 
+    font-size: 4 rem;
+    text-align: center;
+    cursor:pointer;
+
+
+}
+section article:hover{
+    box-shadow: 0 0.1rem 0.4rem #000 ;
+}    
+section article h2, section article p, section article img{
+    margin: 1rem;
+    
+}
+section a{
+
+    color: black;
+}
+section a:hover{
+    color:rgba(216, 57, 57, 0.767);
+}
+/* Pie de pagina */
+footer{
+    background-color: #000;
+    color: white;
+    padding: 1rem;
+}
+
+footer section{
+    float: right;
+    
+}
+
+
+footer div{
+    float: left;
+    
+}
+
+footer p{
+    margin: 0;
+    text-align: center;
+}    
+footer a{
+    
+    color: white;
+    text-decoration: none;
+}
+footer a:hover{
+    color: rgba(216, 57, 57, 0.767);
+}
